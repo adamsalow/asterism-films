@@ -1,142 +1,128 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Asterism Films is an independent film studio in Tennessee creating documentaries, narrative films, and meaningful commercial stories.">
-  <title>Asterism Films</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Asterism Films is the work of independent filmmaker Adam Salow, based in Middle Tennessee." />
+  <meta name="theme-color" content="#092f34" />
+  <title>Asterism Films — Adam Salow</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Asterism Films home">
-      <img src="asterism-logo.png" alt="">
+      <img src="assets/asterism-logo.png" alt="" />
       <span>ASTERISM FILMS</span>
     </a>
-    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
       <a href="#work">Work</a>
+      <a href="#frames">Frames</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main id="main">
-    <section id="top" class="hero">
-      <div class="star-field" aria-hidden="true"></div>
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
-      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
-
-      <div class="hero-content reveal">
-        <p class="eyebrow">Independent film studio</p>
-        <h1>There is more<br>out there.</h1>
-        <p class="hero-copy">Stories of people, places, and ideas that change us.</p>
-        <a class="hero-link" href="#work">Follow the trail <span aria-hidden="true">↓</span></a>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Independent filmmaker · Middle Tennessee</p>
+        <h1>Stories of people,<br>places, and ideas<br><em>that change us.</em></h1>
+        <p class="hero-note">We don’t create the stars.<br>We discover the pattern.</p>
+        <a class="text-link" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
       </div>
 
-      
-
-      <div class="horizon" aria-hidden="true">
-        <span class="ridge ridge-back"></span>
-        <span class="ridge ridge-front"></span>
-        <span class="road"></span>
+      <div class="hero-frames reveal" aria-label="Film stills from Asterism Films productions">
+        <figure class="hero-frame hero-frame-main">
+          <img src="assets/live-band-auburn.jpg" alt="Musicians performing under blue and green stage lights" fetchpriority="high" />
+        </figure>
+        <figure class="hero-frame hero-frame-small">
+          <img src="assets/andrew-interview.jpg" alt="Interview subject outdoors" />
+        </figure>
+        <span class="frame-note">A FEW MOMENTS, KEPT</span>
       </div>
     </section>
 
-    <section class="manifesto">
-      <div class="chapter-mark" aria-hidden="true">01</div>
-      <div class="manifesto-inner reveal">
-        <p class="eyebrow dark">The idea</p>
-        <h2>Every community has its own constellation.</h2>
-        <div class="manifesto-grid">
-          <p>Every family. Every school. Every town. Every life.</p>
-          <p>Stories are already there—waiting for someone to look closely enough to see how the pieces connect.</p>
-        </div>
-        <p class="manifesto-line">We don't create the stars. <em>We discover the pattern.</em></p>
-      </div>
-    </section>
-
-    <section id="work" class="work-section">
+    <section id="work" class="section work">
       <div class="section-heading reveal">
-        <p class="eyebrow">Current expeditions</p>
-        <h2>Stories in motion.</h2>
+        <p class="eyebrow">Selected work</p>
+        <h2>Films in motion.</h2>
       </div>
 
-      <div class="project-grid">
-        <article class="project-card project-improv reveal">
-          <div class="project-number">01</div>
-          <div class="project-art" aria-hidden="true">
-            <span class="spotlight"></span>
-            <span class="stage-line"></span>
-            <span class="figure f1"></span><span class="figure f2"></span><span class="figure f3"></span>
-          </div>
-          <div class="project-copy">
-            <p>Feature documentary · In development</p>
-            <h3>Beginner's Mind</h3>
-            <p>A group of strangers walks into an improv class—and discovers what happens when they stop trying to get everything right.</p>
+      <div class="work-grid">
+        <article class="work-card music-card reveal">
+          <div class="work-card-mark" aria-hidden="true">01</div>
+          <div class="work-card-copy">
+            <p class="project-type">Music video</p>
+            <h3>Brozie O’Donnell</h3>
+            <p>A performance-driven music video, made with the artist.</p>
+            <a class="button-link" href="https://youtu.be/9rRn9Bsl3-Y" target="_blank" rel="noopener noreferrer">Watch the video <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
-        <article class="project-card project-garage reveal">
-          <div class="project-number">02</div>
-          <div class="project-art" aria-hidden="true">
-            <span class="moon"></span>
-            <span class="bike bike-one"></span><span class="bike bike-two"></span>
-            <span class="garage-door"></span>
+        <article class="work-card short-card reveal">
+          <div class="work-card-mark" aria-hidden="true">02</div>
+          <div class="work-card-copy">
+            <p class="project-type">Short film · 2026</p>
+            <h3>Something Worth Seeing</h3>
+            <p>A short film about attention, preparation, and the moments that don’t wait for us to be ready.</p>
+            <p class="availability">Currently available for festival and private screenings.</p>
           </div>
-          <div class="project-copy">
-            <p>Narrative feature · In development</p>
-            <h3>The Garage</h3>
-            <p>A family steps away from screens and rediscovers what has been waiting just outside the frame.</p>
-          </div>
-        </article>
-
-        <article class="project-card project-castle reveal">
-          <div class="project-number">03</div>
-          <div class="project-art" aria-hidden="true">
-            <span class="sunset"></span>
-            <span class="castle-tower t1"></span><span class="castle-tower t2"></span><span class="castle-wall"></span>
-            <span class="hill"></span>
-          </div>
-          <div class="project-copy">
-            <p>Feature documentary · Research</p>
-            <h3>Castle Gwynn</h3>
-            <p>One person's impossible dream, built slowly enough to become a world of its own.</p>
-          </div>
+          <div class="short-card-symbol" aria-hidden="true">✳</div>
         </article>
       </div>
     </section>
 
-    <section id="about" class="about-section">
-      <div class="compass" aria-hidden="true"><span></span></div>
-      <div class="about-copy reveal">
-        <p class="eyebrow dark">About the studio</p>
-        <h2>Curiosity first.<br>Craft always.</h2>
-        <p>Asterism Films is an independent film studio based in Middle Tennessee, creating documentaries, narrative films, and meaningful commercial stories.</p>
-        <p>We are drawn to ordinary people with extraordinary inner lives, places built from obsession, and the small moments that reveal something larger.</p>
+    <section id="frames" class="section frames-section">
+      <div class="section-heading frames-heading reveal">
+        <p class="eyebrow">Behind the frame</p>
+        <h2>A few things I’ve seen.</h2>
+        <p class="section-intro">Stills from documentary, live music, and narrative work. Each one is a real frame from a production.</p>
+      </div>
+      <div class="frames-grid">
+        <figure class="frame frame-wide reveal"><img src="assets/modern-lobby-reflection.jpg" alt="Daylight and colored reflections across a glass interior" loading="lazy" /></figure>
+        <figure class="frame reveal"><img src="assets/child-at-home.jpg" alt="A child working at a table in a lived-in family room" loading="lazy" /></figure>
+        <figure class="frame frame-tall reveal"><img src="assets/live-band-auburn.jpg" alt="Band performing under blue and green lights" loading="lazy" /></figure>
+        <figure class="frame reveal"><img src="assets/red-tracksuits.jpg" alt="Two young athletes walking beside a tree-lined path" loading="lazy" /></figure>
+        <figure class="frame frame-wide reveal"><img src="assets/stairwell-lights.jpg" alt="Geometric stairwell with warm linear lights" loading="lazy" /></figure>
+        <figure class="frame reveal"><img src="assets/dance-floor.jpg" alt="People moving together on a dimly lit dance floor" loading="lazy" /></figure>
+        <figure class="frame reveal"><img src="assets/teal-fence.jpg" alt="Weathered teal fence with hand-painted lettering" loading="lazy" /></figure>
+        <figure class="frame frame-wide reveal"><img src="assets/tiered-seating.jpg" alt="Wooden tiered seating in a modern public interior" loading="lazy" /></figure>
+        <figure class="frame reveal"><img src="assets/lobby-lights.jpg" alt="Warm light fixtures and a perforated architectural wall" loading="lazy" /></figure>
+        <figure class="frame frame-wide reveal"><img src="assets/live-band-stage.jpg" alt="A band performing on a small stage, seen from the audience" loading="lazy" /></figure>
       </div>
     </section>
 
-    <section id="contact" class="contact-section">
-      <div class="contact-stars" aria-hidden="true"></div>
-      <div class="contact-inner reveal">
-        <p class="eyebrow">The next story</p>
-        <h2>Something worth finding?</h2>
-        <a href="mailto:hello@asterismfilms.com">hello@asterismfilms.com</a>
+    <section id="about" class="section about">
+      <div class="about-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Adam</p>
+          <h2>Curiosity first.<br>Craft always.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>Adam Salow is an independent filmmaker based in Middle Tennessee. He earned a B.S. in Business Management and is currently pursuing an MFA in Film and Television at Middle Tennessee State University.</p>
+          <p>He is drawn to people, places, and ordinary moments that open onto something larger. Asterism Films is where that curiosity becomes documentary, narrative, and music-driven work.</p>
+        </div>
       </div>
+    </section>
+
+    <section id="contact" class="contact reveal">
+      <div>
+        <p class="eyebrow">Start a conversation</p>
+        <h2>Have a story in mind?</h2>
+      </div>
+      <a class="contact-link" href="mailto:hello@asterismfilms.com">hello@asterismfilms.com <span aria-hidden="true">↗</span></a>
     </section>
   </main>
 
   <footer>
-    <span>ASTERISM FILMS</span>
+    <a class="footer-brand" href="#top">ASTERISM FILMS</a>
     <span>Middle Tennessee</span>
-    <span>© <span id="year"></span></span>
+    <span>© <span id="year"></span> Adam Salow</span>
   </footer>
 
   <script src="script.js"></script>

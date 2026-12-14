@@ -1,12 +1,15 @@
-# Asterism Films
+# Asterism Films website refresh
 
-Static website for Asterism Films.
+A static, responsive site built from the supplied Asterism Films source.
 
-## GitHub Pages
-Upload the contents of this folder to the root of the `asterism-films` repository. Existing files with the same names can be replaced.
+## Preview
 
-Files:
-- `index.html`
-- `styles.css`
-- `script.js`
-- `assets/asterism-logo.png`
+Open `index.html` in a browser, or serve this directory with any static web server.
+
+## Update notes
+
+- Keeps the supplied Asterism logo and cream/teal visual identity.
+- Features the Brozie O'Donnell music video and lists *Something Worth Seeing* as available for festival and private screenings.
+- Uses real, user-provided production stills in a general frames gallery. No generated images are included.
+- Replace the YouTube URL in `index.html` if the music-video link changes.
+- Contact address remains `hello@asterismfilms.com` from the supplied source.
